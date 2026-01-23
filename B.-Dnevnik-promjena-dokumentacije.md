@@ -26,5 +26,12 @@
 | 2.4 | Treće poglavlje, dodana tablica s UC i FZ | Dean Kranjčec | 23.1.2026. |
 | 2.5 | Drugo poglavlje, dodana 2 funkcijska zahtjeva | Dean Kranjčec | 23.1.2026. | 
 | 2.6 | Treće poglavlje updated s nova 2 FZ | Dean Kranjčec | 23.1.2026. |
-| 2.7 | Dodan dnevnik promjena dokumentacije s dosadašnjim promjenama | Dean Kranjčec | 23.1.2026. |       
+| 2.7 | Dodan dnevnik promjena dokumentacije s dosadašnjim promjenama | Dean Kranjčec | 23.1.2026. |      
+| 2.8 | Deveto poglavlje dodano | Ivan Bubalo | 23.1.2026. |
+| 2.9 | Dodan popis literature | Ivan Bubalo | 23.1.2026. |
+| 3.0 | Peto poglavlje updated | Dominik Dujmić | 23.1.2026. |
+| 3.1 | Četvrto poglavlje updated | Dominik Dujmić | 23.1.2026. |
+| 3.2 | Dodan prikaz aktivnosti grupe | Dean Kranjčec | 23.1.2026. |
+| 3.3 | Treće poglavlje, dodani sekvencijski dijagrami | Dean Kranjčec | 23.1.2026. |
+| 3.4 | Dnevnik promjena dokumentacije updated | Dean Kranjčec | 23.1.2026. | 
      
